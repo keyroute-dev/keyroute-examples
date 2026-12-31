@@ -1,0 +1,11 @@
+# Save to ~/.codex/config.toml
+# Then run: export KEYROUTE_API_KEY="sk-your-keyroute-key"
+
+model_provider = "keyroute"
+model = "gpt-6.2-sol"
+
+[model_providers.keyroute]
+name = "KeyRoute"
+base_url = "https://api.keyroute.dev/v1"
+wire_api = "responses"
+env_key = "KEYROUTE_API_KEY"
