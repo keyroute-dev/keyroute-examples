@@ -1,0 +1,7 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://api.keyroute.dev",
+    "ANTHROPIC_AUTH_TOKEN": "sk-your-keyroute-key",
+    "ANTHROPIC_MODEL": "claude-sonnet-5-6"
+  }
+}
