@@ -1,0 +1,20 @@
+// Save to ~/.config/opencode/opencode.jsonc (OpenCode 2 format)
+// Then run: export KEYROUTE_API_KEY="sk-your-keyroute-key"
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "keyroute/gpt-6.2-sol",
+  "providers": {
+    "keyroute": {
+      "name": "KeyRoute",
+      "env": ["KEYROUTE_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://api.keyroute.dev/v1"
+      },
+      "models": {
+        "gpt-6.2-sol": { "name": "GPT-6.2 Sol" },
+        "deepseek-v4.1-flash-1214": { "name": "DeepSeek V4.1 Flash" }
+      }
+    }
+  }
+}
